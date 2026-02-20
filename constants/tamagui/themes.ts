@@ -93,7 +93,7 @@ const builtThemes = createV5Theme({
 
     button: {
       light: {
-        background: "#d9d9d9",
+        background: "hsla(109, 24%, 35%, 1)",
       },
       dark: {
         background: "#333333",
