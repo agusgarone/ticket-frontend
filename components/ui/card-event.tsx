@@ -1,13 +1,14 @@
 import { MapPinIcon, TicketIcon } from "phosphor-react-native";
 import { Card, Separator, Text, XStack, YStack } from "tamagui";
 
-const CardEvent = () => {
+const CardEvent = ({ onPress }: { onPress: () => void }) => {
   return (
     <Card
       backgroundColor={"white"}
       elevation={2}
       paddingVertical={20}
       paddingHorizontal={8}
+      onPress={onPress}
     >
       <XStack gap={12}>
         <Card.Header>

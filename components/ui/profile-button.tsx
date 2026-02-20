@@ -8,10 +8,10 @@ export const Image = createImage({
   objectPositionPropName: "contentPosition",
 });
 
-const ProfileButton = () => {
+const ProfileButton = ({ onPress }: { onPress: () => void }) => {
   return (
     <XStack paddingStart={20}>
-      <TouchableOpacity>
+      <TouchableOpacity onPress={onPress}>
         <XStack gap={18} items="center">
           <View
             style={{
